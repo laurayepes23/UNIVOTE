@@ -1,0 +1,74 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #70b2e9; /* azul claro de fondo */
+}
+
+/* Barra de navegación */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff; /* azul más fuerte */
+  padding: 15px 80px;
+}
+
+.logo img {
+  height: 150px;   /* ajusta el tamaño */
+  width: auto;    /* mantiene proporción */
+  display: block;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(102, 132, 254);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00264d; /* azul oscuro al pasar */
+}
+
+
+/* ===== Carrusel ===== */
+#carouselExample {
+  margin: 10px auto;
+  max-width: 1000px; /* ancho máximo */
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Imágenes */
+.carousel-inner img {
+  height: 500px; 
+  object-fit: contain;
+  background-color: #000; /* o azul claro si prefieres */
+}
+
+
+/* Botones de control */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  padding: 20px;
+  background-size: 50% 50%;
+  transition: 0.3s;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  background-color: rgba(77, 166, 255, 0.9); /* Azul al hover */
+}
